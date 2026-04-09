@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "713949165708",
+    "project_id": "floraflow-7f195",
+    "storage_bucket": "floraflow-7f195.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:713949165708:android:c8112661a2567a305f23a9",
+        "android_client_info": {
+          "package_name": "com.floraflow.flora_flow"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "713949165708-5tqjbglb9qrm9aab5v1n35resb9ug8ps.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1NtVJRI_4lhf4u4PEd7dDmbNVqY47zn4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "713949165708-5tqjbglb9qrm9aab5v1n35resb9ug8ps.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:713949165708:android:06bb903fd3acbd335f23a9",
+        "android_client_info": {
+          "package_name": "com.floraflow.floraflow"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "713949165708-5tqjbglb9qrm9aab5v1n35resb9ug8ps.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1NtVJRI_4lhf4u4PEd7dDmbNVqY47zn4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "713949165708-5tqjbglb9qrm9aab5v1n35resb9ug8ps.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
